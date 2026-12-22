@@ -1,0 +1,11 @@
+.cards{display:grid;gap:var(--s4)}
+.card{display:flex;flex-direction:column;overflow:hidden;background:var(--white);border-radius:24px;box-shadow:var(--shadow);transition:transform .3s}
+.card:hover{transform:translateY(-6px)}
+.card img{border-radius:0;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.08)}
+.card div{display:flex;flex-direction:column;flex:1;padding:var(--s3)}
+.card p{flex:1}
+.price{margin-bottom:var(--s2);font-size:1.15rem;color:var(--terracotta)}
+#search{max-width:460px;margin-bottom:var(--s3)}
+.filters{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s4)}
+.chip.active{background:var(--terracotta);color:var(--white)}

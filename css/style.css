@@ -1,0 +1,81 @@
+:root{--cream:#FFF8ED;--white:#FFFFFF;--brown:#492719;--terracotta:#C65D3A;--gold:#D9A441;--text:#30231D;--footer:#28150F;
+--s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2rem;--s5:3rem;--s6:5rem;--shadow:0 14px 36px color-mix(in srgb,var(--brown) 12%,transparent)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:1rem/1.7 Inter,sans-serif;background:var(--cream);color:var(--text)}
+h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;color:var(--brown);line-height:1.15}
+h1{font-size:clamp(2.6rem,6.5vw,5rem);margin-bottom:var(--s3)}
+h2{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:var(--s4)}
+h3{font-size:1.4rem;margin-bottom:var(--s1)}
+p{margin-bottom:var(--s2)}
+img{display:block;width:100%;border-radius:24px}
+figure{overflow:hidden}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.icon{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:var(--s2);padding:var(--s2) 5%;background:var(--cream);box-shadow:var(--shadow)}
+.logo{display:flex;align-items:center;gap:var(--s1);margin-right:auto;font-size:1rem;font-weight:700;text-decoration:none}
+.logo .icon{color:var(--terracotta)}
+nav a{color:var(--text);text-decoration:none;font-weight:500}
+nav a:hover,nav a.active{color:var(--terracotta)}
+button{font:inherit;cursor:pointer}
+.btn,.chip{display:inline-block;border:1.5px solid var(--terracotta);border-radius:12px;padding:.7rem 1.3rem;background:var(--terracotta);color:var(--white);font-weight:600;text-decoration:none;transition:.25s}
+.btn:hover{background:var(--brown);border-color:var(--brown);transform:translateY(-2px)}
+.ghost,.chip{background:transparent;color:var(--brown)}
+.ghost:hover{color:var(--white)}
+.order{padding:.5rem .8rem;font-size:.9rem}
+.order b{display:inline-block;min-width:22px;margin-left:4px;border-radius:12px;background:var(--white);color:var(--brown)}
+.bump{animation:bump .4s}
+@keyframes bump{50%{transform:scale(1.5)}}
+.burger{background:none;border:0;color:var(--brown)}
+.hero,.section{padding:var(--s6) 6%}
+.hero{display:grid;gap:var(--s5);align-items:center;position:relative;overflow:hidden}
+.hero .btn{margin-top:var(--s2)}
+.badge{display:inline-block;margin-bottom:var(--s3);padding:.3rem .9rem;border:1px solid var(--gold);border-radius:24px;font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--brown)}
+.visual{position:relative;isolation:isolate}
+.visual::before,.visual::after{content:"";position:absolute;z-index:-1;border-radius:50%}
+.visual::before{width:65%;aspect-ratio:1;top:-12%;right:-10%;background:var(--gold)}
+.visual::after{width:45%;aspect-ratio:1;bottom:-14%;left:-9%;border:2px solid var(--gold)}
+.visual img{aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.white{background:var(--white)}
+.grid,.story{display:grid;gap:var(--s4)}
+.story{align-items:center}
+.quote{margin:var(--s4) 0;padding:var(--s3);border-left:4px solid var(--gold);border-radius:12px;background:var(--cream);font:600 1.4rem/1.4 "Playfair Display",serif;color:var(--brown)}
+.box{background:var(--white);padding:var(--s4);border-radius:24px;box-shadow:var(--shadow);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+.box>.icon{width:44px;height:44px;margin-bottom:var(--s2);color:var(--terracotta)}
+.stars{color:var(--gold);letter-spacing:4px}
+.center{text-align:center;margin-top:var(--s4)}
+.row{display:flex;justify-content:space-between;gap:var(--s2)}
+.map{min-height:260px;display:grid;place-content:center;text-align:center;padding:var(--s4);border:2px dashed var(--gold);border-radius:24px}
+.timeline{margin:0 0 var(--s4) var(--s3)}
+.timeline li{padding-bottom:var(--s3)}
+label{display:block;font-weight:600}
+input,textarea{width:100%;padding:.8rem 1rem;border:1.5px solid var(--gold);border-radius:12px;font:inherit;color:var(--text);background:var(--white)}
+small{display:block;min-height:1.5rem;color:var(--terracotta)}
+footer{background:var(--footer);color:var(--cream);padding:var(--s5) 6% var(--s3)}
+footer h3{color:var(--cream)}
+footer a{display:block;color:var(--cream);text-decoration:none}
+footer a:hover{color:var(--gold)}
+.social{display:flex;gap:var(--s2)}
+.copy{margin-top:var(--s4);text-align:center}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);z-index:20;display:flex;flex-direction:column;gap:var(--s2);padding:var(--s3);background:var(--cream);box-shadow:var(--shadow);transform:translateX(110%);visibility:hidden;transition:.35s}
+.drawer.open{transform:none;visibility:visible}
+.items{flex:1;overflow:auto}
+.item{padding:var(--s2) 0;border-bottom:1px solid var(--gold)}
+.item button{min-width:34px;margin:0 .25rem;border:1px solid var(--terracotta);border-radius:12px;background:var(--white);color:var(--brown)}
+.toast{position:fixed;left:50%;bottom:24px;z-index:30;width:max-content;max-width:90%;padding:.8rem 1.4rem;border-radius:12px;background:var(--brown);color:var(--cream);transform:translate(-50%,160px);visibility:hidden;transition:.35s}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+.fade{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.fade.in{opacity:1;transform:none}
+section[id]{scroll-margin-top:80px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.tel{color:inherit;font-weight:700;white-space:nowrap}
+.box .tel{color:var(--terracotta);font-size:1.15rem}
+footer .tel{display:inline}
+.map-box{margin-top:var(--s4);text-align:center}
+.map-box iframe{display:block;width:100%;height:360px;margin-bottom:var(--s3);border:1px solid var(--gold);border-radius:24px;box-shadow:var(--shadow)}
+.story img,.two>img{aspect-ratio:4/3;object-fit:cover}
+.contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s2);margin-top:var(--s4)}
+.social-btn.telegram{background:var(--brown);border-color:var(--gold)}
+body{overflow-wrap:break-word}
+.grid>*,.story>*{min-width:0}
+@media(max-width:480px){.contact-actions .btn{width:100%;text-align:center}.map-box iframe{height:280px}}

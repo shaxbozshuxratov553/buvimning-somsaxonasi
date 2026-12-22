@@ -1,0 +1,14 @@
+/* Mobile-first: asosiy stillar telefon uchun */
+nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:var(--s2);padding:var(--s3) 5%;background:var(--cream);box-shadow:var(--shadow)}
+nav.open{display:flex}
+@media(max-width:420px){.logo span{max-width:8.5rem}}
+@media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}.logo{font-size:1.25rem}}
+@media(min-width:960px){
+  nav{display:flex;position:static;flex-direction:row;gap:var(--s4);padding:0;box-shadow:none}
+  .burger{display:none}
+  .hero{grid-template-columns:1fr 1fr;min-height:640px}
+  .three,.cards{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr 1fr;align-items:center}
+  .story{grid-template-columns:1.35fr 1fr;gap:var(--s6)}
+}
+@media(min-width:960px) and (max-width:1199px){nav{gap:var(--s2);font-size:.9rem}.logo{font-size:1rem}}

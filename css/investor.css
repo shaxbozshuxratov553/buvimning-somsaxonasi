@@ -1,0 +1,36 @@
+.pitch{background:var(--footer);color:var(--cream)}
+.pitch h1,.pitch h2{color:var(--cream);max-width:16ch}
+.pitch.center h2{margin-inline:auto}
+.pitch .badge{color:var(--gold)}
+.pitch .ghost{color:var(--cream);border-color:var(--gold)}
+.lead{font-size:1.25rem;max-width:60ch}
+.four,.dash{grid-template-columns:1fr}
+.stats strong,.kpi strong{display:block;font:700 2.6rem "Playfair Display",serif;color:var(--terracotta)}
+.kpi{margin:var(--s3) 0}.kpi strong{font-size:1.6rem}
+.demo{display:inline-block;padding:.3rem .8rem;border:2px dashed var(--terracotta);border-radius:12px;font-weight:700}
+#controls label{margin-bottom:var(--s3)}
+input[type=range]{padding:0;border:0;accent-color:var(--terracotta)}
+.bar{margin-bottom:var(--s2)}
+.bar i{display:block;height:16px;border-radius:12px;background:var(--terracotta);transition:width .4s}
+.bar:nth-child(even) i{background:var(--gold)}
+#line{width:100%}
+.axis{display:flex;justify-content:space-between}
+.road{list-style:none;counter-reset:r}
+.road li{counter-increment:r;position:relative;padding:0 0 var(--s4) var(--s5);border-left:2px solid var(--gold);margin-left:var(--s3)}
+.road li::before{content:counter(r);position:absolute;left:-19px;width:36px;height:36px;border-radius:50%;background:var(--brown);color:var(--cream);text-align:center;line-height:36px}
+.road b,.road span{display:block}
+.partner{max-width:640px;margin-top:var(--s3)}
+.slide{padding:var(--s5) 6%}
+@media(min-width:640px){.four{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.four{grid-template-columns:repeat(4,1fr)}.dash{grid-template-columns:1fr 2fr;align-items:start}}
+@media print{@page{size:landscape;margin:8mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important}.noprint{display:none}.slide{break-after:page;padding:var(--s3)}.slide:last-of-type{break-after:auto}.deck .four{grid-template-columns:repeat(2,1fr)}.deck .three{grid-template-columns:repeat(3,1fr)}.road li{padding-bottom:var(--s2)}}
+.journey{list-style:none;display:grid;gap:var(--s3);margin:var(--s4) 0;counter-reset:j}
+.journey li{counter-increment:j;border-top:2px solid var(--gold);padding-top:var(--s2)}
+.journey li::before{content:counter(j);font:700 2rem "Playfair Display",serif;color:var(--gold)}
+.journey b,.journey span{display:block}
+.monthly{margin:var(--s4) 0}
+#months{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;min-height:180px}
+#months button{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;padding:0;border:0;background:none;color:var(--text);font-size:.8rem;text-align:center}
+#months i{display:block;border-radius:12px 12px 0 0;background:var(--gold);transition:background .25s}
+#months button:hover i,#months button[aria-pressed=true] i{background:var(--terracotta)}
+@media(min-width:960px){.journey{grid-template-columns:repeat(4,1fr)}}
